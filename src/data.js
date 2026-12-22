@@ -25,13 +25,14 @@ export const AFFILIATIONS = [
 
 export const INTERESTS = ['digitalart', 'characterdesign', 'gamedev', 'opensource', 'indiegames']
 
-export const STACK = {
-  frontend: ['HTML', 'CSS', 'JavaScript', 'React 18', 'Vite', 'Tailwind', 'React Router', 'TanStack Query', 'MSW', 'Recharts', 'Vitest', 'Next.js', 'TypeScript', 'Vue', 'SCSS'],
-  backend: ['Laravel / PHP', 'Python', 'discord.py', 'Java', 'C#', 'JavaFX', 'Java Swing', 'MySQL', 'PostgreSQL', 'Supabase', 'Redis', 'SQLite', 'Lua'],
-  tooling: ['NPM', 'Bun', 'Docker Compose', 'Nginx', 'Vercel', 'CachyOS', 'Git'],
-  gamedev: ['Godot', 'RPG Maker MZ', 'Roblox Studio'],
-  design: ['Figma', 'Canva', 'Clip Studio Paint', 'IbisPaint X'],
-}
+// [name, icon file in public/images/stack] (no icon: a monogram is drawn instead)
+export const STACK = [
+  ['Frontend', [['HTML', 'html5'], ['CSS', 'css3'], ['JavaScript', 'javascript'], ['React 18', 'react'], ['Vite', 'vitejs'], ['Tailwind', 'tailwindcss'], ['React Router', 'reactrouter'], ['TanStack Query'], ['MSW'], ['Recharts'], ['Vitest', 'vitest'], ['Next.js', 'nextjs'], ['TypeScript', 'typescript'], ['Vue', 'vuejs'], ['SCSS', 'sass']]],
+  ['Backend & data', [['Laravel / PHP', 'laravel'], ['Python', 'python'], ['discord.py'], ['Java', 'java'], ['C#', 'csharp'], ['JavaFX', 'java'], ['Java Swing', 'java'], ['MySQL', 'mysql'], ['PostgreSQL', 'postgresql'], ['Supabase', 'supabase'], ['Redis', 'redis'], ['SQLite', 'sqlite'], ['Lua', 'lua']]],
+  ['Tooling', [['NPM', 'npm'], ['Bun', 'bun'], ['Docker Compose', 'docker'], ['Nginx', 'nginx'], ['Vercel', 'vercel'], ['CachyOS'], ['Git', 'git']]],
+  ['Design', [['Figma', 'figma'], ['Canva', 'canva'], ['Clip Studio Paint'], ['IbisPaint X']]],
+  ['Game development', [['Godot', 'godot'], ['RPG Maker MZ'], ['Roblox Studio']]],
+]
 
 export const LINKS = {
   github: 'https://github.com/dekxisosta',
@@ -42,13 +43,11 @@ export const LINKS = {
 export const GITHUB_USERNAME = 'dekxisosta'
 
 export const SHOWCASE = [
-  { no: '01', label: 'Dental studio', img: 'ivory', bg: 'linear-gradient(135deg,#efe6d6,#d9c7a3)', p: ['#fbf7ef', '#b8935a', '#2c2418'], name: 'Ivory & Co. Dental Studio', blurb: 'An elegant, trust-building site for a dental practice, rebuilt from a single-file HTML concept into a structured Next.js project.', tags: ['Next.js', 'Healthcare'], live: 'https://ivory-and-co-showcase.vercel.app/', gh: 'https://github.com/Dekxisosta/ivory-and-co-showcase' },
-  { no: '02', label: 'Burger joint', img: 'stackd', bg: 'linear-gradient(135deg,#ffd45e,#f08a24)', p: ['#8f1d1d', '#ffd45e', '#fff'], name: 'Stackd Burger Joint', blurb: 'A bold, appetite-first landing page for a burger restaurant, with menu browsing and a food-forward visual identity.', tags: ['Food & Beverage', 'Menu UI'], live: 'https://stackd-showcase.vercel.app/', gh: 'https://github.com/Dekxisosta/stackd-burger-joint-showcase' },
-  { no: '03', label: 'Barbershop', img: 'iron', bg: 'linear-gradient(135deg,#3a3d42,#14161a)', p: ['#1d1f23', '#c98a4b', '#f1ece4'], name: 'Iron & Fade Barber', blurb: 'A high-contrast showcase for a multi-branch barbershop, with branch cards, opening hours and booking calls to action.', tags: ['Multi-branch', 'Grooming'], live: 'https://iron-and-fade-barber-showcase.vercel.app/', gh: 'https://github.com/Dekxisosta/iron-and-fade-barber-showcase' },
-  { no: '04', label: 'Pet grooming', img: 'paisen', bg: 'linear-gradient(135deg,#bfe6df,#ffd9c2)', p: ['#f4fbf9', '#2a9d8f', '#17413c'], name: 'Paisen Mutt Pet Grooming', blurb: 'A friendly pet grooming and care site generated from a full product requirements document, with public pages and a booking flow.', tags: ['Booking flow', 'Pet care'], live: 'https://paisen-mutt-showcase.vercel.app/', gh: 'https://github.com/Dekxisosta/paisen-mutt-showcase' },
+  { no: '01', label: 'Dental studio', img: 'ivory', name: 'Ivory & Co. Dental Studio', blurb: 'An elegant, trust-building site for a dental practice, rebuilt from a single-file HTML concept into a structured Next.js project.', tags: ['Next.js', 'Healthcare'], live: 'https://ivory-and-co-showcase.vercel.app/', gh: 'https://github.com/Dekxisosta/ivory-and-co-showcase' },
+  { no: '02', label: 'Burger joint', img: 'stackd', name: 'Stackd Burger Joint', blurb: 'A bold, appetite-first landing page for a burger restaurant, with menu browsing and a food-forward visual identity.', tags: ['Food & Beverage', 'Menu UI'], live: 'https://stackd-showcase.vercel.app/', gh: 'https://github.com/Dekxisosta/stackd-burger-joint-showcase' },
+  { no: '03', label: 'Barbershop', img: 'iron', name: 'Iron & Fade Barber', blurb: 'A high-contrast showcase for a multi-branch barbershop, with branch cards, opening hours and booking calls to action.', tags: ['Multi-branch', 'Grooming'], live: 'https://iron-and-fade-barber-showcase.vercel.app/', gh: 'https://github.com/Dekxisosta/iron-and-fade-barber-showcase' },
+  { no: '04', label: 'Pet grooming', img: 'paisen', name: 'Paisen Mutt Pet Grooming', blurb: 'A friendly pet grooming and care site generated from a full product requirements document, with public pages and a booking flow.', tags: ['Booking flow', 'Pet care'], live: 'https://paisen-mutt-showcase.vercel.app/', gh: 'https://github.com/Dekxisosta/paisen-mutt-showcase' },
 ]
-
-export const ROMAN = ['i.', 'ii.', 'iii.', 'iv.', 'v.', 'vi.', 'vii.', 'viii.', 'ix.', 'x.']
 
 export const FULL_NAME = 'Nel Xedrik L. Ariscon'
 
@@ -59,4 +58,22 @@ export const BACKGROUND = [
   ['Member', 'ACSS Research and Development Team'],
   ['Roblox Studio Developer', 'Luau / Lua / Game systems'],
   ['Former Dean’s Lister', 'Our Lady of Fatima University · BS in Accountancy'],
+]
+
+export const EMAIL = 'rroquxii@gmail.com'
+
+export const STATS = [
+  ['8+', 'Projects built'],
+  ['100', 'Commits, largest team build'],
+  ['5', 'Person team led'],
+  ['CTO', 'AWSSBG · Univ. of Cabuyao'],
+]
+
+// Lines the portrait cycles through when it is clicked
+export const DIALOGUE = [
+  'Clean, considered websites for real businesses.',
+  'I’m Nel — CTO of AWS Student Builder Group UC and co-founder of KNR Collective.',
+  'I build with React, Next.js and Laravel, and design with an editor’s eye for detail.',
+  'A coder by contract, an artist by ego.',
+  'Open to freelance web development, art and collaborations.',
 ]

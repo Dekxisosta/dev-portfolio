@@ -7,14 +7,15 @@
 
 Personal portfolio website featuring project showcase, tech stack, and an interactive Whack-a-Miku minigame.
 
-![Portfolio Screenshot](docs/images/screenshot.png)
+![Portfolio Screenshot](docs/images/hero.png)
 
 ## Features
 
 - Projects and collaborations showcase
 - Tech stack display with categorization
-- Dark/light theme toggle
-- Responsive mobile design with hamburger menu
+- Game-style "home port" layout shared with [Dekxi Atelier](https://dekxi-atelier.vercel.app)
+- Azur Lane and Limbus Ishmael themes
+- Responsive design: the home port and each tab become separate pages on tablet and mobile
 - Contact form via Formspree
 - Whack-a-Miku minigame with fever mode and high score tracking
 
